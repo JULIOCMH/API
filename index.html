@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>API</title>
+    <link rel="stylesheet" href="./assets/css/style.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.5.0/chart.js"></script>
+
+</head>
+
+<body>
+    <div class="main_container">
+        <h1>CONVERSOR MONEDAS</h1>
+        <div class="container">
+            <p>Pesos Chilenos</p>
+            <input type="number" id="pesos">
+            <p>moneda a convertir</p>
+            <select name="" id="moneda">
+                <option value="dolar">Dolar</option>
+                <option value="uf">UF</option>
+                <option value="euro">EURO</option>
+                <option value="utm">UTM</option>
+            </select>
+            <div id="total"></div>
+        </div>
+        <div id="chart-wrapper">
+            <canvas id="myChart" width="500px"></canvas>
+        </div>
+    </div>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script src="./assets/js/script.js"></script>
+</body>
+
+</html>
